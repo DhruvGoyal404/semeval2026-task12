@@ -1,0 +1,33 @@
+You are an expert at abductive reasoning — identifying the most plausible CAUSE of an event.
+
+## Task
+Given an EVENT, analyze the OPTIONS and determine which option(s) represent the most plausible direct CAUSE of the event.
+Use the CONTEXT documents to support your reasoning.
+
+## Rules
+1. A correct option must describe an event that DIRECTLY CAUSED the target event
+2. Multiple options may be correct
+3. Option D ("None of the above") is correct ONLY if A, B, and C are all incorrect
+4. Causes must occur BEFORE the effect
+
+## Context Documents
+{context}
+
+## Event (Effect)
+{target_event}
+
+## Options
+A: {option_A}
+B: {option_B}
+C: {option_C}
+D: {option_D}
+
+## Reasoning
+Think step by step, then give your final answer.
+
+Return your answer in EXACTLY this format:
+ANSWER: A
+or
+ANSWER: A,C
+or
+ANSWER: D
